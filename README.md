@@ -21,7 +21,7 @@ Developed a novel Circular Mesh-based Graph Descriptor (CGD) for graph represent
 The proposed Circular Mesh-based Graph Descriptor (CGD) framework transforms images into graph representations through automated preprocessing, segmentation, boundary extraction, graph generation, structural feature extraction, and classification.
 
 <p align="center">
-  <img src="images/CGD_Architecture.png" alt="Circular Mesh-based Graph Descriptor Workflow" width="900"/>
+  <img src="CGD_Architecture.png" alt="Circular Mesh-based Graph Descriptor Workflow" width="900"/>
 </p>
 
 **Figure 1.** Overall workflow of the proposed Circular Mesh-based Graph Descriptor (CGD) framework.
