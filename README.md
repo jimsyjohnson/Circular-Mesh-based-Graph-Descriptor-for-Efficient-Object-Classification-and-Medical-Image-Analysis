@@ -16,6 +16,16 @@ Developed a novel Circular Mesh-based Graph Descriptor (CGD) for graph represent
   - Centrality measures
 - Applied the framework to multiple biomedical and computer vision tasks.
 
+- ## Methodology
+
+The proposed Circular Mesh-based Graph Descriptor (CGD) framework transforms images into graph representations through automated preprocessing, segmentation, boundary extraction, graph generation, structural feature extraction, and classification.
+
+<p align="center">
+  <img src="images/CGD_Architecture.png" alt="Circular Mesh-based Graph Descriptor Workflow" width="900"/>
+</p>
+
+**Figure 1.** Overall workflow of the proposed Circular Mesh-based Graph Descriptor (CGD) framework.
+
 **Applications**
 - Breast DCE-MRI malignant lesion detection
 - Alzheimer's disease diagnosis using structural MRI
