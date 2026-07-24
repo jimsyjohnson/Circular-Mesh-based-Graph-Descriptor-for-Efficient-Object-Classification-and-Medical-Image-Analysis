@@ -25,7 +25,18 @@ The proposed Circular Mesh-based Graph Descriptor (CGD) framework transforms ima
 </p>
 
 **Figure 1.** Overall workflow of the proposed Circular Mesh-based Graph Descriptor (CGD) framework.
+### Workflow
 
+The proposed framework consists of the following stages:
+
+1. Image acquisition and preprocessing.
+2. Object segmentation and boundary extraction.
+3. Circular Mesh generation using Circular Mesh Vertex Labeling (CVL).
+4. Automated graph construction and descriptor generation.
+5. Structural feature extraction using graph-theoretic measures.
+6. Machine learning-based object classification.
+
+The framework was evaluated on multiple datasets, including breast DCE-MRI, Alzheimer's structural MRI, fish species, and leaf image datasets.
 **Applications**
 - Breast DCE-MRI malignant lesion detection
 - Alzheimer's disease diagnosis using structural MRI
